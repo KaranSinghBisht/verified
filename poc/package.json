@@ -1,0 +1,13 @@
+{
+    "name": "verified-wallet-pin-vuln-poc",
+    "version": "1.0.0",
+    "description": "PoC for weak PIN-based key derivation in Verified Wallet",
+    "type": "module",
+    "scripts": {
+        "test": "node bruteforce_pin.mjs"
+    },
+    "dependencies": {
+        "crypto-js": "^4.2.0",
+        "ethers": "^6.9.0"
+    }
+}
